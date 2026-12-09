@@ -1,0 +1,39 @@
+
+body {
+    background: linear-gradient(to right, pink, yellow);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    margin: 120px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px gray;
+}
+
+h1 {
+    color: purple;
+}
+
+#joke {
+    font-size: 18px;
+    margin: 25px;
+    color: darkblue;
+}
+
+button {
+    background: purple;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: orange;
+}
