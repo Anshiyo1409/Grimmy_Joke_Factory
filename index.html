@@ -1,24 +1,54 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Silly Joke Factory</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grimmy's Dad Joke Factory 💀</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <h1>😂 Joke Factory 😂</h1>
-        <p>Feeling bored? Let's laugh!</p>
+    <main class="container">
 
-        <div id="joke">
-            Click the button to get a silly joke!
+        <h1>💀 Grimmy's Joke Factory</h1>
+        <p class="subtitle">A little reaper with a terrible sense of humour!</p>
+
+        <div class="counter">
+            😂 Laughs collected: <span id="laughCount">0</span>
         </div>
 
-        <button onclick="generateJoke()">
-            Tell Me a Joke!
-        </button>
-    </div>
+        <div class="speech" id="speech">
+            Hello human! Ready for a terrible dad joke?
+        </div>
+
+        <div class="character" id="grimmy" onclick="tellJoke()">
+            <img src="grimmy.png" alt="Cute purple Grim Reaper Grimmy">
+        </div>
+
+        <p class="instruction">
+            Psst... click on Grimmy for a joke!
+        </p>
+
+        <div class="buttons">
+            <button onclick="tellJoke()" class="joke-btn">
+                😂 Tell Me a Dad Joke
+            </button>
+        </div>
+
+        <div class="voice-buttons">
+            <button onclick="toggleVoice()" id="voiceButton">
+                🔊 Voice ON
+            </button>
+
+            <button onclick="stopVoice()" class="stop-btn">
+                🔇 Stop Voice
+            </button>
+        </div>
+
+        <p class="footer">Made with 💜 and questionable humour.</p>
+
+    </main>
 
     <script src="script.js"></script>
 </body>
